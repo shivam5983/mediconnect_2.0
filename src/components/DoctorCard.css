@@ -1,0 +1,99 @@
+.doctor-card {
+  background: white;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.doctor-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.doctor-image {
+  font-size: 4rem;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.doctor-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.doctor-name {
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+  font-size: 1.3rem;
+}
+
+.doctor-specialization {
+  color: #3498db;
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: 0.3rem;
+}
+
+.doctor-qualification {
+  color: #7f8c8d;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.doctor-experience {
+  color: #555;
+  margin-bottom: 0.3rem;
+  font-size: 0.95rem;
+}
+
+.doctor-hospital {
+  color: #555;
+  margin-bottom: 0.3rem;
+  font-size: 0.95rem;
+}
+
+.doctor-availability {
+  color: #27ae60;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.doctor-description {
+  color: #7f8c8d;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  flex: 1;
+}
+
+.book-appointment-btn {
+  background-color: #3498db;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 5px;
+  text-align: center;
+  font-weight: 600;
+  transition: background-color 0.3s;
+  margin-top: auto;
+}
+
+.book-appointment-btn:hover {
+  background-color: #2980b9;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .doctor-card {
+    padding: 1rem;
+  }
+
+  .doctor-image {
+    font-size: 3rem;
+  }
+}
+
